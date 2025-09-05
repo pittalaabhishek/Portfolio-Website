@@ -1,0 +1,91 @@
+Pittala Abhishek
+Email: pittalaabhishek999@gmail.com | LinkedIn: linkedin.com/in/pittalaabhishek
+Location: Hyderabad, Telangana, India
+TECHNICAL SKILLS
+Programming Languages: Java (OOP & Core Concepts), Golang, JavaScript, Ruby, Python, C++
+Web Development: HTML5, CSS3, WCAG Accessibility, Bootstrap, Responsive Design
+Backend Frameworks: Node.js, Express.js, Ruby on Rails, RESTful APIs
+Frontend Frameworks: React.js, Vue.js, JavaScript ES6+
+Databases: SQL, MySQL, MongoDB, Supabase, Database Design
+Cloud & DevOps: Google Cloud Platform (GCP), Docker, CI/CD, Cloud SQL, Cloud Run
+Version Control: Git, GitHub, Gerrit
+System Design: Microservices Architecture, Scalable Systems, Design Patterns
+Project Management Tools: Jenkins, Jira, Confluence, Agile/Scrum
+Operating Systems: Linux, Windows, macOS
+Development Tools: VS Code, IntelliJ IDEA, Eclipse IDE, Cursor
+PROFESSIONAL EXPERIENCE
+Software Development Engineer 1
+BeautifulCode
+November 2024 - Present
+Hyderabad, India
+Optimized Rails application performance by consolidating multiple redundant database queries into single queries,
+reducing database round-trips and significantly improving execution time
+• Developed full-stack applications using React.js, Golang, Ruby on Rails, MySQL, RDBMS, REST APIs, and JavaScript
+• Successfully refactored Rails 4 application by replacing serialized hash columns with normalized relational database
+tables using foreign keys, ensuring data integrity and Rails 5 compatibility
+• Designed and containerized full-stack application architecture using Docker with Golang backend and React.js frontend
+• Deployed cloud-native services on Google Cloud Platform using Cloud SQL and Cloud Run infrastructure
+• Implemented automated CI/CD pipelines using Jenkins for testing and deployment processes, improving delivery speed
+and reliability
+• Integrated Google Cloud IAM roles and service accounts for secure access control management in cloud-based
+deployments
+• Developed backend services in Golang following Repository Pattern design principles for clean separation of concerns and
+improved testability
+•
+Junior Software Engineer
+Interactive Brokers
+November 2022 - December 2023
+Hyderabad, India
+Developed Interactive Brokers Client Portal Web Application as full-stack developer for international brokerage platform
+serving stock trading and portfolio management
+• Utilized JavaScript, Node.js, SQL, Vue.js, and Git for application development and version control
+• Implemented responsive web design strategies for Portfolio, Widgets Overview, Market Scanner, Bond Scanner, and
+Quote Details pages, achieving 25% increase in user satisfaction metrics
+• Integrated and maintained RESTful APIs for enterprise clients including HSBC, Commsec, and Albilabad, consistently
+meeting project deadlines and exceeding client expectations
+• Collaborated with cross-functional teams including developers and designers to expand application capabilities and
+features
+• Developed high-performance RESTful APIs optimized for responsiveness and scalability
+•
+Junior Software Developer
+Utkarsh
+January 2022 - October 2022
+Hyderabad, India
+Developed comprehensive attendance management system for KMIT students using modern web technologies
+Applied Vue.js, Node.js, and SQL for frontend and backend development
+• Implemented key features including automated attendance tracking, graphical attendance visualization, and statistical
+analysis
+• Created efficient system for identifying students with below-threshold attendance percentages, significantly reducing
+manual tracking time
+•
+•PROJECTS
+•E-Commerce Application (React.js, Supabase) - Built comprehensive e-commerce web application similar to
+Flipkart using React.js frontend and Supabase backend. Implemented user authentication, product listings with
+advanced filtering, shopping cart management, order placement system, order history tracking, and real-time order status
+updates.
+Repository: github.com/pittalaabhishek/E-COMMERCE
+•PeerPedia - Quora Clone (Ruby on Rails) - Developed collaborative web application for knowledge sharing where
+users can create, edit, and share articles. Built with Ruby on Rails, featuring user registration, authentication, and
+contribution to shared knowledge base.
+Repository: github.com/pittalaabhishek/peerpedia
+•Golang Projects Collection - Built 15+ mini and mid-sized projects in Golang including CLI-based todo application,
+image generator, HTML link parser, file renamer, sitemap crawler, URL shortener, and GCP-deployed services.
+Demonstrated practical knowledge of Go concurrency, standard library, and real-world application development patterns.
+Repository: github.com/pittalaabhishek/Golang-Projects
+CODING PROFILES
+•LeetCode: Solved 600+ algorithmic problems - leetcode.com/LeviAckerman
+•Codeforces: Solved 200+ competitive programming problems - codeforces.com/profile/pittalaabhishek
+EDUCATION
+Bachelor of Technology in Information Technology
+Keshav Memorial Institute of Technology, Hyderabad
+August 2019 - July 2023
+CGPA: 7.95/10.0
+Intermediate Education (MPC)
+Sri Chaitanya Junior Kalasala, Hyderabad
+EXTRACURRICULAR ACTIVITIES
+•Speed Cubing: Solving Rubik’s Cube under 20 seconds
+•Technical Reading: Reading technology blogs and staying updated with industry trends
+•Manager, Organizing Committee: KMIT (June 2022 - March 2023)
+•Head Boy: School Leadership Role (June 2016 - March 2017)
+•Reading: Non-Fiction Books
+•Athletics: Participating in 100m sprint races
