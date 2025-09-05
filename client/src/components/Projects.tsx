@@ -25,12 +25,12 @@ export default function Projects() {
       alt: "Question and answer platform interface similar to Quora with discussion threads"
     },
     {
-      title: "Age & Gender Detector",
-      description: "A Deep Learning project for detecting Age and Gender developed using Python and Machine Learning. This computer vision application uses advanced ML algorithms to analyze facial features and predict demographic information.",
-      technologies: ["Python", "Machine Learning", "Computer Vision", "Deep Learning"],
-      github: "https://github.com/pittalaabhishek/age-gender-detector-python",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "AI facial recognition interface analyzing demographics and biometric data"
+      title: "Weather Web App",
+      description: "A React application that fetches real-time weather data using React Query and displays weather conditions, temperature, and icons for any city. Features API error handling, loading states, and responsive design with OpenWeather API integration.",
+      technologies: ["React", "React Query", "JavaScript", "OpenWeather API"],
+      github: "https://github.com/pittalaabhishek/Weather-Web-App",
+      image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Weather dashboard showing forecast data and weather conditions interface"
     },
     {
       title: "E-Commerce with Golang",
@@ -62,9 +62,9 @@ export default function Projects() {
       "Recoil": "bg-primary/10 text-primary",
       "Supabase": "bg-secondary/10 text-secondary",
       "Python": "bg-primary/10 text-primary",
-      "Machine Learning": "bg-secondary/10 text-secondary",
-      "Computer Vision": "bg-primary/10 text-primary",
-      "Deep Learning": "bg-secondary/10 text-secondary",
+      "React": "bg-primary/10 text-primary",
+      "React Query": "bg-secondary/10 text-secondary",
+      "OpenWeather API": "bg-primary/10 text-primary",
       "Go": "bg-secondary/10 text-secondary",
       "Golang": "bg-secondary/10 text-secondary",
       "Backend": "bg-primary/10 text-primary",
