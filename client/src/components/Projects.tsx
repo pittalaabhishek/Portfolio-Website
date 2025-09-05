@@ -5,24 +5,48 @@ export default function Projects() {
       description: "Built comprehensive e-commerce web application similar to Flipkart using React.js frontend and Supabase backend. Features include user authentication, product listings with advanced filtering, shopping cart management, and real-time order tracking.",
       technologies: ["React.js", "Supabase", "JavaScript"],
       github: "https://github.com/pittalaabhishek/E-COMMERCE",
-      image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=450",
-      alt: "E-commerce development workspace showing product interface design"
+      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Modern e-commerce shopping interface with products and cart"
     },
     {
       title: "PeerPedia - Quora Clone",
       description: "Developed collaborative web application for knowledge sharing where users can create, edit, and share articles. Built with Ruby on Rails, featuring user registration, authentication, and contribution to shared knowledge base.",
       technologies: ["Ruby on Rails", "PostgreSQL", "Authentication"],
       github: "https://github.com/pittalaabhishek/peerpedia",
-      image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=450",
-      alt: "Ruby development workspace with collaborative platform interface"
+      image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Knowledge sharing platform with question and answer interface"
     },
     {
       title: "Golang Projects Collection",
       description: "Built 15+ mini and mid-sized projects in Golang including CLI-based todo application, image generator, HTML link parser, file renamer, sitemap crawler, URL shortener, and GCP-deployed services.",
       technologies: ["Golang", "CLI Tools", "GCP", "Microservices"],
       github: "https://github.com/pittalaabhishek/Golang-Projects",
-      image: "https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=450",
-      alt: "Professional coding workspace with Go programming environment"
+      image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Terminal and command line interface showcasing CLI applications"
+    },
+    {
+      title: "Task Management System",
+      description: "Full-stack task management application with real-time collaboration features. Built with Node.js backend and React frontend, featuring project organization, team collaboration, and progress tracking.",
+      technologies: ["Node.js", "React.js", "MongoDB", "Socket.io"],
+      github: "https://github.com/pittalaabhishek/task-manager",
+      image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Project management dashboard with task boards and collaboration tools"
+    },
+    {
+      title: "Weather Dashboard",
+      description: "Interactive weather application with location-based forecasts and real-time updates. Features include weather maps, daily/weekly forecasts, and mobile-responsive design using modern web APIs.",
+      technologies: ["JavaScript", "Weather API", "CSS3", "Chart.js"],
+      github: "https://github.com/pittalaabhishek/weather-dashboard",
+      image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Weather dashboard showing forecast data and interactive charts"
+    },
+    {
+      title: "Portfolio Website",
+      description: "Professional portfolio website showcasing projects and skills. Built with modern web technologies, featuring responsive design, smooth animations, and optimized performance.",
+      technologies: ["React.js", "TypeScript", "Tailwind CSS", "Vite"],
+      github: "https://github.com/pittalaabhishek/portfolio",
+      image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Modern portfolio website design with clean layout and responsive interface"
     }
   ];
 
@@ -37,7 +61,16 @@ export default function Projects() {
       "Golang": "bg-secondary/10 text-secondary",
       "CLI Tools": "bg-primary/10 text-primary",
       "GCP": "bg-primary/10 text-primary",
-      "Microservices": "bg-secondary/10 text-secondary"
+      "Microservices": "bg-secondary/10 text-secondary",
+      "Node.js": "bg-secondary/10 text-secondary",
+      "MongoDB": "bg-primary/10 text-primary",
+      "Socket.io": "bg-secondary/10 text-secondary",
+      "Weather API": "bg-primary/10 text-primary",
+      "CSS3": "bg-secondary/10 text-secondary",
+      "Chart.js": "bg-primary/10 text-primary",
+      "TypeScript": "bg-primary/10 text-primary",
+      "Tailwind CSS": "bg-secondary/10 text-secondary",
+      "Vite": "bg-primary/10 text-primary"
     };
     return colors[tech as keyof typeof colors] || "bg-muted/10 text-muted-foreground";
   };
