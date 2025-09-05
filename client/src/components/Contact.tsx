@@ -9,8 +9,8 @@ export default function Contact() {
     {
       icon: "fab fa-linkedin",
       title: "LinkedIn",
-      value: "pittalaabhishek",
-      href: "https://linkedin.com/in/pittalaabhishek"
+      value: "pittala-abhishek-981388179",
+      href: "https://www.linkedin.com/in/pittala-abhishek-981388179/"
     },
     {
       icon: "fab fa-github",
@@ -21,8 +21,8 @@ export default function Contact() {
     {
       icon: "fas fa-code",
       title: "LeetCode",
-      value: "LeviAckerman",
-      href: "https://leetcode.com/LeviAckerman"
+      value: "Levi_Ackerman_",
+      href: "https://leetcode.com/u/Levi_Ackerman_/"
     }
   ];
 

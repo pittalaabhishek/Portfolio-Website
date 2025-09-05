@@ -44,7 +44,7 @@ export default function Hero() {
         </div>
         <div className="flex justify-center space-x-6">
           <a 
-            href="https://linkedin.com/in/pittalaabhishek" 
+            href="https://www.linkedin.com/in/pittala-abhishek-981388179/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
@@ -69,7 +69,7 @@ export default function Hero() {
             <i className="fas fa-envelope text-2xl"></i>
           </a>
           <a 
-            href="https://leetcode.com/LeviAckerman" 
+            href="https://leetcode.com/u/Levi_Ackerman_/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"

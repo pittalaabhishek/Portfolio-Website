@@ -36,7 +36,7 @@ export default function Education() {
                   <h4 className="font-semibold text-foreground">LeetCode</h4>
                   <p className="text-muted-foreground">600+ Problems Solved</p>
                 </div>
-                <a href="https://leetcode.com/LeviAckerman" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80">
+                <a href="https://leetcode.com/u/Levi_Ackerman_/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80">
                   <i className="fas fa-external-link-alt"></i>
                 </a>
               </div>
