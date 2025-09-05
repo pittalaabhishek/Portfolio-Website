@@ -29,8 +29,8 @@ export default function Projects() {
       description: "A Deep Learning project for detecting Age and Gender developed using Python and Machine Learning. This computer vision application uses advanced ML algorithms to analyze facial features and predict demographic information.",
       technologies: ["Python", "Machine Learning", "Computer Vision", "Deep Learning"],
       github: "https://github.com/pittalaabhishek/age-gender-detector-python",
-      image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "AI machine learning interface with face detection and demographic analysis"
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Woman's face being analyzed by facial recognition and AI technology for age and gender detection"
     },
     {
       title: "E-Commerce with Golang",
@@ -45,8 +45,8 @@ export default function Projects() {
       description: "A simple chat system using Go and gRPC that supports: Unary RPC for private messaging, Server-side streaming for real-time chat room updates, Bidirectional streaming for live group chat. Users can join rooms and communicate in real-time.",
       technologies: ["Go", "gRPC", "Real-time", "Streaming"],
       github: "https://github.com/pittalaabhishek/Chat-Application",
-      image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Modern chat application with real-time messaging bubbles and conversation interface"
+      image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Mobile phone showing chat conversation with message bubbles and typing interface"
     }
   ];
 
