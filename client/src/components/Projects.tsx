@@ -5,48 +5,48 @@ export default function Projects() {
       description: "A repository containing a Twitter Clone project, built with a focus on replicating core microblogging functionalities, user interactions, and a real-time feed, leveraging modern web development technologies.",
       technologies: ["Ruby", "Ruby on Rails", "Authentication", "Real-time"],
       github: "https://github.com/pittalaabhishek/Twitter-Clone",
-      image: "https://images.unsplash.com/photo-1611262588024-d12430b98920?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Social media platform interface showing tweets and user interactions"
+      image: "https://images.unsplash.com/photo-1611605698335-8b1569810432?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Twitter-like social media feed interface with posts and interactions"
     },
     {
       title: "E-Commerce Application",
       description: "This is a full-featured e-commerce web application inspired by Flipkart, built using React.js for the frontend, Recoil for state management, and Supabase as the backend service for authentication, database management, and real-time features.",
       technologies: ["React.js", "JavaScript", "Recoil", "Supabase"],
       github: "https://github.com/pittalaabhishek/E-COMMERCE",
-      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Modern e-commerce shopping interface with products and cart"
+      image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Online shopping website with product displays and shopping cart features"
     },
     {
       title: "PeerPedia - Q&A Platform",
       description: "A community-driven Q&A platform where users can ask questions, share knowledge, and connect through meaningful discussions. Designed to foster collaborative learning and provide reliable insights on various topics.",
       technologies: ["Ruby", "Ruby on Rails", "PostgreSQL", "Authentication"],
       github: "https://github.com/pittalaabhishek/peerpedia",
-      image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Knowledge sharing platform with question and answer interface"
+      image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Question and answer platform interface similar to Quora with discussion threads"
     },
     {
       title: "Age & Gender Detector",
       description: "A Deep Learning project for detecting Age and Gender developed using Python and Machine Learning. This computer vision application uses advanced ML algorithms to analyze facial features and predict demographic information.",
       technologies: ["Python", "Machine Learning", "Computer Vision", "Deep Learning"],
       github: "https://github.com/pittalaabhishek/age-gender-detector-python",
-      image: "https://images.unsplash.com/photo-1555949963-f1fae282a5d1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "AI and machine learning interface showing facial recognition technology"
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Facial recognition and AI analysis technology detecting person demographics"
     },
     {
       title: "E-Commerce with Golang",
       description: "This repository presents an e-commerce platform, developed exclusively in Go. It serves as a foundational implementation of an online retail system, with its core logic built entirely within the Go ecosystem.",
       technologies: ["Go", "Golang", "Backend", "Microservices"],
       github: "https://github.com/pittalaabhishek/e-commerce_with_golang",
-      image: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Backend development workspace showing Go programming environment"
+      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "E-commerce backend development with Go programming and server architecture"
     },
     {
       title: "Chat Application",
       description: "A simple chat system using Go and gRPC that supports: Unary RPC for private messaging, Server-side streaming for real-time chat room updates, Bidirectional streaming for live group chat. Users can join rooms and communicate in real-time.",
       technologies: ["Go", "gRPC", "Real-time", "Streaming"],
       github: "https://github.com/pittalaabhishek/Chat-Application",
-      image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Real-time chat application interface with messaging and communication features"
+      image: "https://images.unsplash.com/photo-1587560699334-cc4ff634909a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Chat application interface showing real-time messaging and group conversations"
     }
   ];
 
