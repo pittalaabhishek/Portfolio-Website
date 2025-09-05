@@ -29,24 +29,24 @@ export default function Projects() {
       description: "A Deep Learning project for detecting Age and Gender developed using Python and Machine Learning. This computer vision application uses advanced ML algorithms to analyze facial features and predict demographic information.",
       technologies: ["Python", "Machine Learning", "Computer Vision", "Deep Learning"],
       github: "https://github.com/pittalaabhishek/age-gender-detector-python",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Facial recognition and AI analysis technology detecting person demographics"
+      image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "AI machine learning interface with face detection and demographic analysis"
     },
     {
       title: "E-Commerce with Golang",
       description: "This repository presents an e-commerce platform, developed exclusively in Go. It serves as a foundational implementation of an online retail system, with its core logic built entirely within the Go ecosystem.",
       technologies: ["Go", "Golang", "Backend", "Microservices"],
       github: "https://github.com/pittalaabhishek/e-commerce_with_golang",
-      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "E-commerce backend development with Go programming and server architecture"
+      image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Golang backend development workspace with clean code and server architecture"
     },
     {
       title: "Chat Application",
       description: "A simple chat system using Go and gRPC that supports: Unary RPC for private messaging, Server-side streaming for real-time chat room updates, Bidirectional streaming for live group chat. Users can join rooms and communicate in real-time.",
       technologies: ["Go", "gRPC", "Real-time", "Streaming"],
       github: "https://github.com/pittalaabhishek/Chat-Application",
-      image: "https://images.unsplash.com/photo-1587560699334-cc4ff634909a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Chat application interface showing real-time messaging and group conversations"
+      image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Modern chat application with real-time messaging bubbles and conversation interface"
     }
   ];
 
