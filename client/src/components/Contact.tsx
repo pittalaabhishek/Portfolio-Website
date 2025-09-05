@@ -46,7 +46,7 @@ export default function Contact() {
             >
               <i className={`${method.icon} text-3xl text-primary mb-3 group-hover:scale-110 transition-transform`}></i>
               <h3 className="font-semibold mb-2">{method.title}</h3>
-              <p className="text-sm text-muted-foreground">{method.value}</p>
+              <p className="text-xs text-muted-foreground break-words">{method.value}</p>
             </a>
           ))}
         </div>
