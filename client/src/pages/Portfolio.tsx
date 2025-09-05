@@ -7,9 +7,19 @@ import Experience from '@/components/Experience';
 import Projects from '@/components/Projects';
 import Education from '@/components/Education';
 import Contact from '@/components/Contact';
+import BackgroundSelector from '@/components/BackgroundSelector';
 
 export default function Portfolio() {
   const [activeSection, setActiveSection] = useState('home');
+  const [showBackgroundSelector, setShowBackgroundSelector] = useState(false);
+
+  useEffect(() => {
+    // Check if we should show background selector from URL parameter
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('select-background') === 'true') {
+      setShowBackgroundSelector(true);
+    }
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -30,6 +40,18 @@ export default function Portfolio() {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  const handleBackgroundSelect = (imageUrl: string) => {
+    // Store the selected background in localStorage for persistence
+    localStorage.setItem('selectedBackground', imageUrl);
+    // Remove the URL parameter and reload to show portfolio with new background
+    window.history.replaceState({}, '', window.location.pathname);
+    window.location.reload();
+  };
+
+  if (showBackgroundSelector) {
+    return <BackgroundSelector onSelect={handleBackgroundSelect} />;
+  }
 
   return (
     <div className="bg-background text-foreground font-sans antialiased">
