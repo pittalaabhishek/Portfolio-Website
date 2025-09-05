@@ -1,76 +1,76 @@
 export default function Projects() {
   const projects = [
     {
+      title: "Twitter Clone",
+      description: "A repository containing a Twitter Clone project, built with a focus on replicating core microblogging functionalities, user interactions, and a real-time feed, leveraging modern web development technologies.",
+      technologies: ["Ruby", "Ruby on Rails", "Authentication", "Real-time"],
+      github: "https://github.com/pittalaabhishek/Twitter-Clone",
+      image: "https://images.unsplash.com/photo-1611262588024-d12430b98920?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Social media platform interface showing tweets and user interactions"
+    },
+    {
       title: "E-Commerce Application",
-      description: "Built comprehensive e-commerce web application similar to Flipkart using React.js frontend and Supabase backend. Features include user authentication, product listings with advanced filtering, shopping cart management, and real-time order tracking.",
-      technologies: ["React.js", "Supabase", "JavaScript"],
+      description: "This is a full-featured e-commerce web application inspired by Flipkart, built using React.js for the frontend, Recoil for state management, and Supabase as the backend service for authentication, database management, and real-time features.",
+      technologies: ["React.js", "JavaScript", "Recoil", "Supabase"],
       github: "https://github.com/pittalaabhishek/E-COMMERCE",
       image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
       alt: "Modern e-commerce shopping interface with products and cart"
     },
     {
-      title: "PeerPedia - Quora Clone",
-      description: "Developed collaborative web application for knowledge sharing where users can create, edit, and share articles. Built with Ruby on Rails, featuring user registration, authentication, and contribution to shared knowledge base.",
-      technologies: ["Ruby on Rails", "PostgreSQL", "Authentication"],
+      title: "PeerPedia - Q&A Platform",
+      description: "A community-driven Q&A platform where users can ask questions, share knowledge, and connect through meaningful discussions. Designed to foster collaborative learning and provide reliable insights on various topics.",
+      technologies: ["Ruby", "Ruby on Rails", "PostgreSQL", "Authentication"],
       github: "https://github.com/pittalaabhishek/peerpedia",
       image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
       alt: "Knowledge sharing platform with question and answer interface"
     },
     {
-      title: "Golang Projects Collection",
-      description: "Built 15+ mini and mid-sized projects in Golang including CLI-based todo application, image generator, HTML link parser, file renamer, sitemap crawler, URL shortener, and GCP-deployed services.",
-      technologies: ["Golang", "CLI Tools", "GCP", "Microservices"],
-      github: "https://github.com/pittalaabhishek/Golang-Projects",
-      image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Terminal and command line interface showcasing CLI applications"
+      title: "Age & Gender Detector",
+      description: "A Deep Learning project for detecting Age and Gender developed using Python and Machine Learning. This computer vision application uses advanced ML algorithms to analyze facial features and predict demographic information.",
+      technologies: ["Python", "Machine Learning", "Computer Vision", "Deep Learning"],
+      github: "https://github.com/pittalaabhishek/age-gender-detector-python",
+      image: "https://images.unsplash.com/photo-1555949963-f1fae282a5d1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "AI and machine learning interface showing facial recognition technology"
     },
     {
-      title: "Task Management System",
-      description: "Full-stack task management application with real-time collaboration features. Built with Node.js backend and React frontend, featuring project organization, team collaboration, and progress tracking.",
-      technologies: ["Node.js", "React.js", "MongoDB", "Socket.io"],
-      github: "https://github.com/pittalaabhishek/task-manager",
-      image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Project management dashboard with task boards and collaboration tools"
+      title: "E-Commerce with Golang",
+      description: "This repository presents an e-commerce platform, developed exclusively in Go. It serves as a foundational implementation of an online retail system, with its core logic built entirely within the Go ecosystem.",
+      technologies: ["Go", "Golang", "Backend", "Microservices"],
+      github: "https://github.com/pittalaabhishek/e-commerce_with_golang",
+      image: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Backend development workspace showing Go programming environment"
     },
     {
-      title: "Weather Dashboard",
-      description: "Interactive weather application with location-based forecasts and real-time updates. Features include weather maps, daily/weekly forecasts, and mobile-responsive design using modern web APIs.",
-      technologies: ["JavaScript", "Weather API", "CSS3", "Chart.js"],
-      github: "https://github.com/pittalaabhishek/weather-dashboard",
-      image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Weather dashboard showing forecast data and interactive charts"
-    },
-    {
-      title: "Portfolio Website",
-      description: "Professional portfolio website showcasing projects and skills. Built with modern web technologies, featuring responsive design, smooth animations, and optimized performance.",
-      technologies: ["React.js", "TypeScript", "Tailwind CSS", "Vite"],
-      github: "https://github.com/pittalaabhishek/portfolio",
-      image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Modern portfolio website design with clean layout and responsive interface"
+      title: "Chat Application",
+      description: "A simple chat system using Go and gRPC that supports: Unary RPC for private messaging, Server-side streaming for real-time chat room updates, Bidirectional streaming for live group chat. Users can join rooms and communicate in real-time.",
+      technologies: ["Go", "gRPC", "Real-time", "Streaming"],
+      github: "https://github.com/pittalaabhishek/Chat-Application",
+      image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "Real-time chat application interface with messaging and communication features"
     }
   ];
 
   const getTechColor = (tech: string) => {
     const colors = {
       "React.js": "bg-primary/10 text-primary",
-      "Supabase": "bg-secondary/10 text-secondary",
       "JavaScript": "bg-primary/10 text-primary",
+      "Ruby": "bg-destructive/10 text-destructive",
       "Ruby on Rails": "bg-destructive/10 text-destructive",
       "PostgreSQL": "bg-primary/10 text-primary",
       "Authentication": "bg-secondary/10 text-secondary",
+      "Real-time": "bg-secondary/10 text-secondary",
+      "Recoil": "bg-primary/10 text-primary",
+      "Supabase": "bg-secondary/10 text-secondary",
+      "Python": "bg-primary/10 text-primary",
+      "Machine Learning": "bg-secondary/10 text-secondary",
+      "Computer Vision": "bg-primary/10 text-primary",
+      "Deep Learning": "bg-secondary/10 text-secondary",
+      "Go": "bg-secondary/10 text-secondary",
       "Golang": "bg-secondary/10 text-secondary",
-      "CLI Tools": "bg-primary/10 text-primary",
-      "GCP": "bg-primary/10 text-primary",
+      "Backend": "bg-primary/10 text-primary",
       "Microservices": "bg-secondary/10 text-secondary",
-      "Node.js": "bg-secondary/10 text-secondary",
-      "MongoDB": "bg-primary/10 text-primary",
-      "Socket.io": "bg-secondary/10 text-secondary",
-      "Weather API": "bg-primary/10 text-primary",
-      "CSS3": "bg-secondary/10 text-secondary",
-      "Chart.js": "bg-primary/10 text-primary",
-      "TypeScript": "bg-primary/10 text-primary",
-      "Tailwind CSS": "bg-secondary/10 text-secondary",
-      "Vite": "bg-primary/10 text-primary"
+      "gRPC": "bg-primary/10 text-primary",
+      "Streaming": "bg-secondary/10 text-secondary"
     };
     return colors[tech as keyof typeof colors] || "bg-muted/10 text-muted-foreground";
   };
