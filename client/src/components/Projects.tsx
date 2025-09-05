@@ -29,8 +29,8 @@ export default function Projects() {
       description: "A Deep Learning project for detecting Age and Gender developed using Python and Machine Learning. This computer vision application uses advanced ML algorithms to analyze facial features and predict demographic information.",
       technologies: ["Python", "Machine Learning", "Computer Vision", "Deep Learning"],
       github: "https://github.com/pittalaabhishek/age-gender-detector-python",
-      image: "https://images.unsplash.com/photo-1569017388730-020b5f80a004?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
-      alt: "Woman's face being scanned and analyzed by AI facial recognition technology"
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=450",
+      alt: "AI facial recognition interface analyzing demographics and biometric data"
     },
     {
       title: "E-Commerce with Golang",
