@@ -1,0 +1,674 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pittala Abhishek - Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                borderRadius: {
+                    lg: "var(--radius)",
+                    md: "calc(var(--radius) - 2px)",
+                    sm: "calc(var(--radius) - 4px)",
+                },
+                colors: {
+                    background: "var(--background)",
+                    foreground: "var(--foreground)",
+                    card: {
+                        DEFAULT: "var(--card)",
+                        foreground: "var(--card-foreground)",
+                    },
+                    popover: {
+                        DEFAULT: "var(--popover)",
+                        foreground: "var(--popover-foreground)",
+                    },
+                    primary: {
+                        DEFAULT: "var(--primary)",
+                        foreground: "var(--primary-foreground)",
+                    },
+                    secondary: {
+                        DEFAULT: "var(--secondary)",
+                        foreground: "var(--secondary-foreground)",
+                    },
+                    muted: {
+                        DEFAULT: "var(--muted)",
+                        foreground: "var(--muted-foreground)",
+                    },
+                    accent: {
+                        DEFAULT: "var(--accent)",
+                        foreground: "var(--accent-foreground)",
+                    },
+                    destructive: {
+                        DEFAULT: "var(--destructive)",
+                        foreground: "var(--destructive-foreground)",
+                    },
+                    border: "var(--border)",
+                    input: "var(--input)",
+                    ring: "var(--ring)",
+                },
+                fontFamily: {
+                    sans: ["Inter", "system-ui", "sans-serif"],
+                    mono: ["JetBrains Mono", "Consolas", "monospace"],
+                }
+            },
+        }
+    };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --background: hsl(0 0% 4%);
+            --foreground: hsl(0 0% 95%);
+            --card: hsl(0 0% 11%);
+            --card-foreground: hsl(0 0% 95%);
+            --popover: hsl(0 0% 11%);
+            --popover-foreground: hsl(0 0% 95%);
+            --primary: hsl(217 91% 60%);
+            --primary-foreground: hsl(0 0% 100%);
+            --secondary: hsl(158 64% 52%);
+            --secondary-foreground: hsl(0 0% 100%);
+            --muted: hsl(0 0% 16%);
+            --muted-foreground: hsl(0 0% 65%);
+            --accent: hsl(217 91% 60%);
+            --accent-foreground: hsl(0 0% 100%);
+            --destructive: hsl(0 84% 60%);
+            --destructive-foreground: hsl(0 0% 98%);
+            --border: hsl(0 0% 20%);
+            --input: hsl(0 0% 16%);
+            --ring: hsl(217 91% 60%);
+            --radius: 0.75rem;
+        }
+        
+        * {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, hsl(217 91% 60%), hsl(158 64% 52%));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .backdrop-blur-custom {
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .skill-tag {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-tag:hover {
+            transform: scale(1.05);
+            background: hsl(217 91% 60%);
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-background text-foreground font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-custom bg-background/80 border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="text-xl font-bold gradient-text">PA</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-muted-foreground hover:text-primary transition-colors">Home</a>
+                    <a href="#about" class="text-muted-foreground hover:text-primary transition-colors">About</a>
+                    <a href="#skills" class="text-muted-foreground hover:text-primary transition-colors">Skills</a>
+                    <a href="#experience" class="text-muted-foreground hover:text-primary transition-colors">Experience</a>
+                    <a href="#projects" class="text-muted-foreground hover:text-primary transition-colors">Projects</a>
+                    <a href="#contact" class="text-muted-foreground hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden text-foreground">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <!-- Background tech workspace image -->
+        <div class="absolute inset-0 z-0">
+            <!-- Professional software engineer workspace with multiple monitors and modern setup -->
+            <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080" alt="Professional workspace" class="w-full h-full object-cover opacity-20" />
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                <span class="gradient-text">Pittala Abhishek</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-muted-foreground mb-8 max-w-2xl mx-auto">
+                Software Development Engineer crafting scalable solutions with modern technologies
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                <a href="#contact" class="bg-primary text-primary-foreground px-8 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+                    Get In Touch
+                </a>
+                <a href="#projects" class="border border-border px-8 py-3 rounded-lg font-medium hover:bg-card transition-colors">
+                    View Work
+                </a>
+            </div>
+            <div class="flex justify-center space-x-6">
+                <a href="https://linkedin.com/in/pittalaabhishek" target="_blank" class="text-muted-foreground hover:text-primary transition-colors">
+                    <i class="fab fa-linkedin text-2xl"></i>
+                </a>
+                <a href="https://github.com/pittalaabhishek" target="_blank" class="text-muted-foreground hover:text-primary transition-colors">
+                    <i class="fab fa-github text-2xl"></i>
+                </a>
+                <a href="mailto:pittalaabhishek999@gmail.com" class="text-muted-foreground hover:text-primary transition-colors">
+                    <i class="fas fa-envelope text-2xl"></i>
+                </a>
+                <a href="https://leetcode.com/LeviAckerman" target="_blank" class="text-muted-foreground hover:text-primary transition-colors">
+                    <i class="fas fa-code text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-card/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">About Me</h2>
+                <p class="text-muted-foreground max-w-2xl mx-auto">
+                    Passionate software engineer with expertise in full-stack development and cloud technologies
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <!-- Modern tech office environment with developers working -->
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Tech office environment" class="rounded-lg shadow-lg w-full h-auto" />
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Full-Stack Developer & Problem Solver</h3>
+                    <p class="text-muted-foreground mb-6 leading-relaxed">
+                        Based in Hyderabad, India, I'm a Software Development Engineer with a passion for creating efficient, scalable solutions. 
+                        With experience across multiple programming languages and frameworks, I specialize in building robust web applications 
+                        and optimizing system performance.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-primary w-6"></i>
+                            <span class="text-muted-foreground">Hyderabad, Telangana, India</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-graduation-cap text-primary w-6"></i>
+                            <span class="text-muted-foreground">B.Tech Information Technology (CGPA: 7.95/10.0)</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-trophy text-primary w-6"></i>
+                            <span class="text-muted-foreground">600+ LeetCode Problems Solved</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-cube text-primary w-6"></i>
+                            <span class="text-muted-foreground">Speed Cubing: Sub-20 seconds</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Technical Skills</h2>
+                <p class="text-muted-foreground">Technologies and tools I work with</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Programming Languages -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-code text-primary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Programming Languages</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Java</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Golang</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">JavaScript</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Ruby</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Python</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">C++</span>
+                    </div>
+                </div>
+
+                <!-- Frontend Development -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-palette text-secondary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Frontend Development</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">React.js</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Vue.js</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">HTML5</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">CSS3</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Bootstrap</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Responsive Design</span>
+                    </div>
+                </div>
+
+                <!-- Backend Development -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-server text-primary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Backend Development</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Node.js</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Express.js</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Ruby on Rails</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">RESTful APIs</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Microservices</span>
+                    </div>
+                </div>
+
+                <!-- Databases -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-database text-secondary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Databases</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">MySQL</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">MongoDB</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">SQL</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Supabase</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Database Design</span>
+                    </div>
+                </div>
+
+                <!-- Cloud & DevOps -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-cloud text-primary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Cloud & DevOps</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Google Cloud Platform</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Docker</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">CI/CD</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Cloud Run</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Jenkins</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Others -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-tools text-secondary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Tools & Others</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Git</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">GitHub</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">VS Code</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Jira</span>
+                        <span class="skill-tag bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Agile/Scrum</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-card/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Professional Experience</h2>
+                <p class="text-muted-foreground">My journey in software development</p>
+            </div>
+            <div class="space-y-8">
+                <!-- BeautifulCode -->
+                <div class="bg-card p-8 rounded-lg border border-border hover-lift">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-primary">Software Development Engineer 1</h3>
+                            <p class="text-xl text-foreground">BeautifulCode</p>
+                        </div>
+                        <div class="text-muted-foreground">
+                            <span>November 2024 - Present</span>
+                            <br>
+                            <span>Hyderabad, India</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 text-muted-foreground">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Optimized Rails application performance by consolidating multiple redundant database queries into single queries, reducing database round-trips and significantly improving execution time</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Developed full-stack applications using React.js, Golang, Ruby on Rails, MySQL, RDBMS, REST APIs, and JavaScript</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Successfully refactored Rails 4 application by replacing serialized hash columns with normalized relational database tables using foreign keys, ensuring data integrity and Rails 5 compatibility</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Designed and containerized full-stack application architecture using Docker with Golang backend and React.js frontend</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Deployed cloud-native services on Google Cloud Platform using Cloud SQL and Cloud Run infrastructure</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Interactive Brokers -->
+                <div class="bg-card p-8 rounded-lg border border-border hover-lift">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-primary">Junior Software Engineer</h3>
+                            <p class="text-xl text-foreground">Interactive Brokers</p>
+                        </div>
+                        <div class="text-muted-foreground">
+                            <span>November 2022 - December 2023</span>
+                            <br>
+                            <span>Hyderabad, India</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 text-muted-foreground">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Developed Interactive Brokers Client Portal Web Application as full-stack developer for international brokerage platform serving stock trading and portfolio management</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Implemented responsive web design strategies for Portfolio, Widgets Overview, Market Scanner, Bond Scanner, and Quote Details pages, achieving 25% increase in user satisfaction metrics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Integrated and maintained RESTful APIs for enterprise clients including HSBC, Commsec, and Albilabad, consistently meeting project deadlines and exceeding client expectations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Developed high-performance RESTful APIs optimized for responsiveness and scalability</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Utkarsh -->
+                <div class="bg-card p-8 rounded-lg border border-border hover-lift">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-primary">Junior Software Developer</h3>
+                            <p class="text-xl text-foreground">Utkarsh</p>
+                        </div>
+                        <div class="text-muted-foreground">
+                            <span>January 2022 - October 2022</span>
+                            <br>
+                            <span>Hyderabad, India</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 text-muted-foreground">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Developed comprehensive attendance management system for KMIT students using modern web technologies</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Applied Vue.js, Node.js, and SQL for frontend and backend development</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Implemented key features including automated attendance tracking, graphical attendance visualization, and statistical analysis</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary mt-1 mr-3 text-sm"></i>
+                            <span>Created efficient system for identifying students with below-threshold attendance percentages, significantly reducing manual tracking time</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Featured Projects</h2>
+                <p class="text-muted-foreground">Some of my recent work and contributions</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- E-Commerce Application -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="mb-4">
+                        <!-- Coding workspace setup with multiple screens showing an e-commerce interface -->
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=450" alt="E-commerce development workspace" class="w-full h-48 object-cover rounded-lg" />
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">E-Commerce Application</h3>
+                    <p class="text-muted-foreground mb-4 text-sm">
+                        Built comprehensive e-commerce web application similar to Flipkart using React.js frontend and Supabase backend. 
+                        Features include user authentication, product listings with advanced filtering, shopping cart management, and real-time order tracking.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">React.js</span>
+                        <span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-xs">Supabase</span>
+                        <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">JavaScript</span>
+                    </div>
+                    <a href="https://github.com/pittalaabhishek/E-COMMERCE" target="_blank" class="inline-flex items-center text-primary hover:text-primary/80 transition-colors">
+                        <i class="fab fa-github mr-2"></i>
+                        View on GitHub
+                    </a>
+                </div>
+
+                <!-- PeerPedia -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="mb-4">
+                        <!-- Close-up of developer hands typing code on keyboard with Ruby code visible on screen -->
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=450" alt="Ruby development workspace" class="w-full h-48 object-cover rounded-lg" />
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">PeerPedia - Quora Clone</h3>
+                    <p class="text-muted-foreground mb-4 text-sm">
+                        Developed collaborative web application for knowledge sharing where users can create, edit, and share articles. 
+                        Built with Ruby on Rails, featuring user registration, authentication, and contribution to shared knowledge base.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-destructive/10 text-destructive px-2 py-1 rounded text-xs">Ruby on Rails</span>
+                        <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">PostgreSQL</span>
+                        <span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-xs">Authentication</span>
+                    </div>
+                    <a href="https://github.com/pittalaabhishek/peerpedia" target="_blank" class="inline-flex items-center text-primary hover:text-primary/80 transition-colors">
+                        <i class="fab fa-github mr-2"></i>
+                        View on GitHub
+                    </a>
+                </div>
+
+                <!-- Golang Projects -->
+                <div class="bg-card p-6 rounded-lg border border-border hover-lift">
+                    <div class="mb-4">
+                        <!-- Professional coding workspace showing Go code on multiple monitors -->
+                        <img src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=450" alt="Go programming workspace" class="w-full h-48 object-cover rounded-lg" />
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Golang Projects Collection</h3>
+                    <p class="text-muted-foreground mb-4 text-sm">
+                        Built 15+ mini and mid-sized projects in Golang including CLI-based todo application, image generator, 
+                        HTML link parser, file renamer, sitemap crawler, URL shortener, and GCP-deployed services.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-xs">Golang</span>
+                        <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">CLI Tools</span>
+                        <span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs">GCP</span>
+                        <span class="bg-secondary/10 text-secondary px-2 py-1 rounded text-xs">Microservices</span>
+                    </div>
+                    <a href="https://github.com/pittalaabhishek/Golang-Projects" target="_blank" class="inline-flex items-center text-primary hover:text-primary/80 transition-colors">
+                        <i class="fab fa-github mr-2"></i>
+                        View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-card/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Education & Achievements</h2>
+                <p class="text-muted-foreground">Academic background and notable accomplishments</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Education -->
+                <div class="bg-card p-8 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-graduation-cap text-primary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Education</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="font-semibold text-foreground">Bachelor of Technology in Information Technology</h4>
+                            <p class="text-muted-foreground">Keshav Memorial Institute of Technology, Hyderabad</p>
+                            <p class="text-sm text-muted-foreground">August 2019 - July 2023 | CGPA: 7.95/10.0</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-foreground">Intermediate Education (MPC)</h4>
+                            <p class="text-muted-foreground">Sri Chaitanya Junior Kalasala, Hyderabad</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coding Achievements -->
+                <div class="bg-card p-8 rounded-lg border border-border hover-lift">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-trophy text-secondary text-2xl mr-3"></i>
+                        <h3 class="text-xl font-semibold">Coding Achievements</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h4 class="font-semibold text-foreground">LeetCode</h4>
+                                <p class="text-muted-foreground">600+ Problems Solved</p>
+                            </div>
+                            <a href="https://leetcode.com/LeviAckerman" target="_blank" class="text-primary hover:text-primary/80">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h4 class="font-semibold text-foreground">Codeforces</h4>
+                                <p class="text-muted-foreground">200+ Problems Solved</p>
+                            </div>
+                            <a href="https://codeforces.com/profile/pittalaabhishek" target="_blank" class="text-primary hover:text-primary/80">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-foreground">Leadership</h4>
+                            <p class="text-muted-foreground">Manager, Organizing Committee - KMIT</p>
+                            <p class="text-sm text-muted-foreground">June 2022 - March 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4 gradient-text">Let's Connect</h2>
+            <p class="text-muted-foreground mb-12 max-w-2xl mx-auto">
+                I'm always interested in new opportunities and interesting projects. 
+                Whether you have a question or just want to say hi, feel free to reach out!
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <a href="mailto:pittalaabhishek999@gmail.com" class="bg-card p-6 rounded-lg border border-border hover-lift group">
+                    <i class="fas fa-envelope text-3xl text-primary mb-3 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-semibold mb-2">Email</h3>
+                    <p class="text-sm text-muted-foreground">pittalaabhishek999@gmail.com</p>
+                </a>
+                <a href="https://linkedin.com/in/pittalaabhishek" target="_blank" class="bg-card p-6 rounded-lg border border-border hover-lift group">
+                    <i class="fab fa-linkedin text-3xl text-primary mb-3 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-semibold mb-2">LinkedIn</h3>
+                    <p class="text-sm text-muted-foreground">pittalaabhishek</p>
+                </a>
+                <a href="https://github.com/pittalaabhishek" target="_blank" class="bg-card p-6 rounded-lg border border-border hover-lift group">
+                    <i class="fab fa-github text-3xl text-primary mb-3 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-semibold mb-2">GitHub</h3>
+                    <p class="text-sm text-muted-foreground">pittalaabhishek</p>
+                </a>
+                <a href="https://leetcode.com/LeviAckerman" target="_blank" class="bg-card p-6 rounded-lg border border-border hover-lift group">
+                    <i class="fas fa-code text-3xl text-primary mb-3 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="font-semibold mb-2">LeetCode</h3>
+                    <p class="text-sm text-muted-foreground">LeviAckerman</p>
+                </a>
+            </div>
+            <div class="text-center">
+                <p class="text-muted-foreground mb-4">Based in Hyderabad, Telangana, India</p>
+                <p class="text-sm text-muted-foreground">
+                    © 2024 Pittala Abhishek. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navigation links
+        (function() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Add active state to navigation items based on scroll position
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('section[id]');
+                const navLinks = document.querySelectorAll('nav a[href^="#"]');
+                
+                let currentSection = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    if (scrollY >= sectionTop) {
+                        currentSection = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-primary');
+                    link.classList.add('text-muted-foreground');
+                    if (link.getAttribute('href') === `#${currentSection}`) {
+                        link.classList.remove('text-muted-foreground');
+                        link.classList.add('text-primary');
+                    }
+                });
+            });
+
+            // Mobile menu toggle functionality
+            const mobileMenuButton = document.querySelector('button');
+            const navigation = document.querySelector('nav div div:last-child');
+            
+            // TODO: Implement mobile menu toggle functionality
+            // TODO: Add intersection observer for scroll animations
+            // TODO: Add loading states for external links
+        })();
+    </script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-import heroImage from '@assets/hero-mountain-landscape.jpg';
+import heroImage from '../../../attached_assets/photo-1746908592757-2c1d682b71db.avif';
 
 export default function Hero() {
   // Get background from localStorage or use default
@@ -15,10 +15,10 @@ export default function Hero() {
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <img 
-          src={getBackgroundImage()} 
-          alt="Professional background design" 
-          className="w-full h-full object-cover opacity-20" 
+        <img
+          src={getBackgroundImage()}
+          alt="Professional background design"
+          className="w-full h-full object-cover opacity-20"
         />
       </div>
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -29,15 +29,15 @@ export default function Hero() {
           Software Development Engineer crafting scalable solutions with modern technologies
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-          <a 
-            href="#contact" 
+          <a
+            href="#contact"
             className="bg-primary text-primary-foreground px-8 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors"
             data-testid="button-get-in-touch"
           >
             Get In Touch
           </a>
-          <a 
-            href="#projects" 
+          <a
+            href="#projects"
             className="border border-border px-8 py-3 rounded-lg font-medium hover:bg-card transition-colors"
             data-testid="button-view-work"
           >
@@ -45,34 +45,34 @@ export default function Hero() {
           </a>
         </div>
         <div className="flex justify-center space-x-6">
-          <a 
-            href="https://www.linkedin.com/in/pittala-abhishek-981388179/" 
-            target="_blank" 
+          <a
+            href="https://www.linkedin.com/in/pittala-abhishek-981388179/"
+            target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
             data-testid="link-linkedin"
           >
             <i className="fab fa-linkedin text-2xl"></i>
           </a>
-          <a 
-            href="https://github.com/pittalaabhishek" 
-            target="_blank" 
+          <a
+            href="https://github.com/pittalaabhishek"
+            target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
             data-testid="link-github"
           >
             <i className="fab fa-github text-2xl"></i>
           </a>
-          <a 
-            href="mailto:pittalaabhishek999@gmail.com" 
+          <a
+            href="mailto:pittalaabhishek999@gmail.com"
             className="text-muted-foreground hover:text-primary transition-colors"
             data-testid="link-email"
           >
             <i className="fas fa-envelope text-2xl"></i>
           </a>
-          <a 
-            href="https://leetcode.com/u/Levi_Ackerman_/" 
-            target="_blank" 
+          <a
+            href="https://leetcode.com/u/Levi_Ackerman_/"
+            target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
             data-testid="link-leetcode"
